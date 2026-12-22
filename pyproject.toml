@@ -41,6 +41,11 @@ rich = [
 
 [dependency-groups]
 dev = [
+    # Called by make targets and scripts; CI used to install these with pipx.
+    "isort",
+    "black",
+    "hatch",
+
     "jiggle-version>=2.1.0",
     # The [all] extra pulls google-re2, which has no cp315 wheel and fails to
     # build on Windows (missing absl headers). The base package is pure Python
